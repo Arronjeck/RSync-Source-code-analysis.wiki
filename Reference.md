@@ -9,7 +9,7 @@
 ## RSync参考网站
 * [rsync算法原理和工作流程分析](https://www.cnblogs.com/f-ck-need-u/p/7226781.html)
 * [RSYNC 的核心算法](https://coolshell.cn/articles/7425.html#more-7425)
-* [Rsync的实现算法 - 技术笔记 - CSDN博客](blog.csdn.net/alburthoffman/article/details/23885209)
+* [Rsync的实现算法 - 技术笔记 - CSDN博客](https://blog.csdn.net/alburthoffman/article/details/23885209)
 * [使用rsync +cwrsync实现windows和linux的文件同步 - CSDN博客](https://blog.csdn.net/crx05/article/details/74987043)
 * [zsync](zsync.moria.org.uk)
 * [rsync与cwRsync - yfceshi - 博客园](www.cnblogs.com/yfceshi/p/7093155.html)
