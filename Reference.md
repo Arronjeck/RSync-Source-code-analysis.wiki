@@ -12,4 +12,4 @@
 * [Rsync的实现算法 - 技术笔记 - CSDN博客](https://blog.csdn.net/alburthoffman/article/details/23885209)
 * [使用rsync +cwrsync实现windows和linux的文件同步 - CSDN博客](https://blog.csdn.net/crx05/article/details/74987043)
 * [zsync](http://zsync.moria.org.uk)
-* [rsync与cwRsync - yfceshi - 博客园](www.cnblogs.com/yfceshi/p/7093155.html)
+* [rsync与cwRsync - yfceshi - 博客园](http://www.cnblogs.com/yfceshi/p/7093155.html)
